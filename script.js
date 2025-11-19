@@ -1,14 +1,13 @@
-
-
 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-mensagem.textContent = '';
-mensagem.className = '';
 
 function validar(){
 let email = document.getElementById("email").value.trim();
 let senha = document.getElementById("senha").value;
 let mensagem = document.getElementById("msg");
 
+mensagem.textContent = '';
+mensagem.className = '';
+    
     if (email === ""){
         mensagem.textContent = 'Campo email vazio!'
         mensagem.className = 'error';
@@ -66,4 +65,5 @@ let mensagem = document.getElementById("msg");
     mensagem.textContent = 'Login realizado com sucesso!';
     mensagem.className = 'success'; 
     return false;     
+
 }
